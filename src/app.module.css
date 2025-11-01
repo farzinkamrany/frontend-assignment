@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+.container {
+  @apply min-h-screen w-screen bg-[#888] flex flex-col items-center p-6 pt-20;
+}
+.header {
+  @apply flex justify-center items-center flex-col;
+}
+.title {
+  @apply text-4xl md:text-5xl font-extrabold text-white mb-6 text-center drop-shadow-lg;
+}
+
+.createButton {
+  @apply bg-gray-800
+  text-white px-6 py-3 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all duration-300 mb-6;
+}
+
+.emptyText {
+  @apply text-white/80 text-center text-lg mt-10;
+}
+
+.listWrapper {
+  @apply w-full max-w-3xl space-y-4;
+}

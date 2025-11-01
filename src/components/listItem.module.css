@@ -1,0 +1,44 @@
+@reference "tailwindcss";
+
+.container {
+  @apply flex justify-between items-center p-4 bg-gray-700/80 backdrop-blur-md border border-gray-500/20 rounded-xl shadow-md hover:shadow-lg hover:border-gray-400/40 transition-all duration-200;
+}
+
+.content {
+  @apply flex flex-col space-y-1;
+}
+
+.title {
+  @apply font-bold text-lg bg-clip-text text-transparent bg-gray-300 transition-all duration-300;
+}
+
+.group:hover .title {
+  @apply scale-105;
+}
+.actions {
+  @apply flex justify-end space-x-3;
+}
+
+.subtitle {
+  @apply text-gray-300 transition-colors duration-300;
+}
+
+.group:hover .subtitle {
+  @apply text-white;
+}
+
+.timestamp {
+  @apply text-[11px] text-gray-400 font-mono tracking-wide italic mt-1 opacity-80 transition-all duration-300;
+}
+
+.group:hover .timestamp {
+  @apply opacity-100 text-gray-100;
+}
+
+.buttons {
+  @apply flex space-x-2;
+}
+
+.button {
+  @apply hover:scale-105 transition-transform;
+}
